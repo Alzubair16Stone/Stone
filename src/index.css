@@ -1,0 +1,116 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Consolas, monospace;
+  --color-bg-deep: #050505;
+  --color-surface: rgba(10, 10, 10, 0.65);
+  --color-border-glass: rgba(255, 255, 255, 0.1);
+  --color-accent: #0070f3;
+  --color-muted: #888888;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply m-0 min-h-svh bg-[#050505] font-sans text-white antialiased;
+    background-color: #050505;
+  }
+
+  ::selection {
+    background: rgba(0, 112, 243, 0.35);
+    color: #fff;
+  }
+}
+
+/* Layered border glow: conic spin + radial breathe + sheen drift */
+@keyframes border-glow-spin {
+  from {
+    transform: rotate(0deg) scale(1.42);
+  }
+  to {
+    transform: rotate(360deg) scale(1.42);
+  }
+}
+
+@keyframes border-glow-breathe {
+  0%,
+  100% {
+    opacity: 0.42;
+    filter: blur(12px) brightness(0.98) saturate(1.05);
+  }
+  35% {
+    opacity: 0.95;
+    filter: blur(22px) brightness(1.22) saturate(1.25);
+  }
+  70% {
+    opacity: 0.58;
+    filter: blur(15px) brightness(1.08) saturate(1.12);
+  }
+}
+
+@keyframes border-glow-shimmer {
+  0% {
+    opacity: 0.2;
+    transform: translateX(-14%) translateY(-12%) rotate(-2deg);
+  }
+  50% {
+    opacity: 0.62;
+    transform: translateX(12%) translateY(10%) rotate(1deg);
+  }
+  100% {
+    opacity: 0.2;
+    transform: translateX(-14%) translateY(-12%) rotate(-2deg);
+  }
+}
+
+@keyframes border-glow-hue {
+  0%,
+  100% {
+    filter: hue-rotate(-6deg);
+  }
+  50% {
+    filter: hue-rotate(10deg);
+  }
+}
+
+.animate-border-glow-sheen {
+  animation: border-glow-shimmer 2.4s ease-in-out infinite;
+}
+
+.animate-border-glow-spin {
+  animation: border-glow-spin 4.2s linear infinite, border-glow-hue 10s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-border-glow {
+  animation: border-glow-breathe 2.2s ease-in-out infinite;
+  will-change: opacity, filter;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-border-glow-spin {
+    animation: none;
+    filter: none;
+    will-change: auto;
+  }
+  .animate-border-glow {
+    animation: none;
+    opacity: 0.75;
+    filter: blur(14px) brightness(1.06);
+    will-change: auto;
+  }
+  .animate-border-glow-sheen {
+    animation: none;
+    opacity: 0.32;
+    transform: none;
+  }
+}
+
+.noise-overlay {
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+}

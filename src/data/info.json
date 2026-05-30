@@ -1,0 +1,130 @@
+{
+  "project_metadata": {
+    "target_style_reference": "https://rig.ai/",
+    "theme": "Modern Dark High-Tech",
+    "primary_font": "Inter, system-ui, sans-serif",
+    "accent_color": "#ffffff",
+    "background_color": "#050505"
+  },
+  "design_system": {
+    "visual_vibe": {
+      "background": "Deep black with subtle radial gradients or noise texture",
+      "borders": "Thin 1px borders with low opacity (rgba(255,255,255,0.1))",
+      "cards": "Glassmorphism effect with backdrop-blur-md and subtle hover lift",
+      "typography": "Bold headers, wide letter spacing for subheaders, mono-font for code snippets",
+      "animations": "Smooth fade-ins, spring-based hover scales, and 'bento box' layout transitions"
+    },
+    "colors": {
+      "bg": "#050505",
+      "fg": "#FFFFFF",
+      "muted": "#888888",
+      "accent": "#0070f3",
+      "border": "rgba(255, 255, 255, 0.1)"
+    }
+  },
+  "content_structure": {
+    "welcome_overlay": {
+      "greeting": "Welcome",
+      "title": "Glad you are here",
+      "subtitle": "Take a short tour — we will scroll you into the work, stack, and projects with a smooth motion.",
+      "cta": "Enter & explore"
+    },
+    "hero_section": {
+      "headline": "Building the future of web with clean code.",
+      "subheadline": "Senior Full-stack Developer specializing in high-performance applications.",
+      "cta_primary": "View Projects",
+      "cta_secondary": "Copy Email",
+      "contact_email": "alzubair16stone@gmail.com"
+    },
+    "bento_grid_sections": [
+      {
+        "id": "about",
+        "title": "About Me",
+        "content": "Crafting digital experiences at the intersection of design and engineering."
+      },
+      {
+        "id": "tech_stack",
+        "title": "Stack",
+        "items": [
+          "Vite",
+          "React",
+          "TailwindCSS",
+          "TypeScript",
+          "Node.js",
+          "Docker",
+          "Git",
+          "GitHub"
+        ]
+      },
+      {
+        "id": "status",
+        "title": "Availability",
+        "content": "Available for new opportunities"
+      },
+      {
+        "id": "projects",
+        "title": "Projects",
+        "content": "Here are some of my projects."
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "content": "Here are some of my contact information."
+      },
+      {
+        "id": "social",
+        "title": "Social",
+        "content": "Here are some of my social media links and my resume. You can download it by clicking the button below."
+      }
+    ],
+    "projects": [
+      {
+        "name": "AI Dashboard",
+        "description": "High-performance analytics for SaaS platforms.",
+        "link": "#",
+        "img": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&auto=format&fit=crop&q=80",
+        "image_placeholder": "Glassy card with abstract UI"
+      },
+      {
+        "name": "Weather App",
+        "description": "Weather app using the OpenWeatherMap API.",
+        "link": "#",
+        "image_placeholder": "Glassy card with abstract UI"
+      },
+      {
+        "name": "Todo List",
+        "description": "Todo list app using the React Hooks and Local Storage.",
+        "link": "#",
+        "image_placeholder": "Glassy card with abstract UI"
+      },
+      {
+        "name": "Blog",
+        "description": "Blog app using the React Hooks and Local Storage.",
+        "link": "#",
+        "image_placeholder": "Glassy card with abstract UI"
+      },
+      {
+        "name": "E-commerce",
+        "description": "E-commerce app using the React Hooks and Local Storage.",
+        "link": "#",
+        "image_placeholder": "Glassy card with abstract UI"
+      },
+      {
+        "name": "Flip Clock",
+        "description": "Flip clock app using the React Hooks and Local Storage.",
+        "link": "https://flipclock-sage.vercel.app/",
+        "img": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200&auto=format&fit=crop&q=80",
+        "image_placeholder": "Glassy card with abstract UI"
+      }
+    ]
+  },
+  "instructions_for_cursor": {
+    "layout_engine": "Use Tailwind CSS and Framer Motion for animations.",
+    "component_style": "Implement 'Bento Box' layout inspired by rig.ai.",
+    "ui_elements": [
+      "Use subtle glowing effects on hover.",
+      "Implement a sticky navigation with backdrop filter blur.",
+      "Buttons should have a slight scale effect on click."
+    ]
+  }
+}
